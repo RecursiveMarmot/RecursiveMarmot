@@ -31,47 +31,6 @@
 
 ### 💻 Programming Languages
 
-
-
-
-
-
-
-### 🌐 Frontend Development
-
-
-
-
-
-### 🚀 Backend Development
-
-
-
-
-
-### ⚙️ DevOps & Tools
-
-
-
-
-
-
----
-
-## 🎯 Featured Projects
-
-<div align="center">
-
-### 🏆 Top Repositories
-
-| Project | Description | Tech Stack | Stars |
-|---------|-------------|------------|-------|
-| **[Java Full Stack](https://github.com/RecursiveMarmot/Java_full_stack)** | Complete full-stack Java application with modern UI |    |  |
-| **[YuYou Backend](https://github.com/RecursiveMarmot/YuYou-backend)** | Backend for social networking application |   |  |
-| **[SmartStrat Platform](https://github.com/RecursiveMarmot/smartStrat-frontend)** | Strategy management platform |   |  |
-
-</div>
-
 ---
 
 ## 📊 GitHub Analytics
